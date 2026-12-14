@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAbout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAddMedicine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmDailyClosing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmNotifications.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmPatientHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmPrescription.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmPurchasing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmStock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmStockMedicine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSupport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
